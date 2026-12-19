@@ -14,7 +14,7 @@ public class UserSubtraction {
 
         int sub = a - b;
 
-        System.out.println("Addition = " + sub);
+        System.out.println("Subtraction = " + sub);
 
         sc.close();
     }
